@@ -3,30 +3,42 @@
     <head>
         <meta charset="UTF-8" />
         <title>Yakuza Informational Website</title>
-        <link rel ="icon"
+                <link rel = "stylesheet" href = "style.css">
+        <link rel = "icon"
               type = "images/png"
               href = "images/yakuza0favicon.png">
     </head>
-    <body style = background-color:darkslategrey>
+    <body>
         <!-- logo -->
         <img src = "images/yakuza0logo.png"
              alt = "The logo for Yakuza 0"
+             id = "logo"
              width = 480
              height = 275>
         <p></p>
+        
+        <!-- navigation -->
+        <nav>
         <!-- link to index.html -->
-        <a href = "index.html" style = "font-size:30px; color:aqua">Home</a>
+        <div class = "navbutton">   
+        <a href = "index.html">Home</a>
+        </div> 
         <!-- link to characters.html -->
-        <a href = "characters.html" style = "font-size:30px; color:aqua">Characters</a>
+        <div class = "navbutton">
+        <a href = "characters.html">Characters</a>
+        </div> 
         <!-- Link to character abilities -->
-        <a href = "kiryu-abilities.html"
-           style = "font-size:30px; color:gold">Kiryu Abilities</a>
-        <a href = "majima-abilities.html"
-           style = "font-size:30px; color:aqua">Majima Abilities</a>
+        <div class = "navbutton">
+        <a href = "kiryu-abilities.html">Kiryu Abilities</a>
+        </div>
+        <div class = "navbutton">
+        <a href = "majima-abilities.html">Majima Abilities</a>
+        </div> 
         <!-- link to minigames.html -->
-        <a href = "minigames.html" style = "font-size:30px; color:aqua">Minigames</a>
-        <!-- link to items.html -->
-        <a href = "items.html" style = "font-size:30px; color:aqua">Items</a>
+        <div class = "navbutton">
+        <a href = "minigames.html">Minigames</a>
+        </div> 
+        </nav>
         <!-- List of fighting styles-->
         <p style = "font-size:35px; color:lightskyblue"><u>Fighting Styles</u></p>
         <ul style = "font-size:30px; color: lightskyblue">
@@ -34,10 +46,9 @@
             <li>Rush</li>
             <li>Beast</li>
             <li>Legend</li>
-        
+        </ul>
 
         <!-- table for Brawler style abilities -->
-        
         <table>
             <caption>Brawler Style</caption>
             <tr>
@@ -50,6 +61,100 @@
                 <td>When you are at critical health, your heat gauge fills over time. 
                     However, it only fills until it gets to 2nd gear</td>
                 <td>30,000</td>
+            </tr>
+            <tr>
+                <td>Attack Power Up #1</td>
+                <td>Damage of regular attacks and heat actions for the Thug style increases</td>
+                <td>2,000,000</td>
+            </tr>
+            <tr>
+                <td>Pride of the White Tiger</td>
+                <td>Your heat gauge increases when you taunt an enemy</td>
+                <td>30,000,000</td>
+            </tr>
+            <tr>
+                <td>Fighting Knowledge (Fighting Spirit)</td>
+                <td>Counter attack damage increases while you are in heat mode</td>
+                <td>30,000,000</td>
+            </tr>
+            <tr>
+                <td>Fighting Knowledge (Off The Charts)</td>
+                <td>Your first attack sends an enemy flying and puts you in 3rd gear heat</td>
+                <td>30,000,000</td>
+            </tr>
+            <tr>
+                <td>Attack Power Up #2</td>
+                <td>Damage of regular attacks and heat actions for the brawler style increases</td>
+                <td>100,000,000</td>
+            </tr>
+            <tr>
+                <td>Fighting Knowledge (Hard Hitter)</td>
+                <td>Can grab an enemy and perform a combo attack when in 2nd gear heat (after grabbing
+                an enemy)</td>
+                <td>100,000,000</td>
+            </tr>
+            <tr>
+                <td>Pride of the Black Tortoise</td>
+                <td>Defending against enemy attacks with L1/LB builds your heat gauge up. but only until 
+                it gets up to 2nd gear</td>
+                <td>100,000,000</td>
+            </tr>
+            <tr>
+                <td>Attack Power Up #3</td>
+                <td>Damage of regular attacks and heat actions for the brawler style increases</td>
+                <td>400,000,000</td>
+            </tr>
+            <tr>
+                <td>Fighting Knowledge (Super Fighting Spirit)</td>
+                <td>Counter attack damage increases even further when in 3rd gear heat</td>
+                <td>400,000,000</td>
+            </tr>
+            <tr>
+                <td>Secret of the Drunk King (Angry Drinker)</td>
+                <td>When you are intoxicated, your heat gauge fills when you are hit by enemies</td>
+                <td>400,000,000</td>
+            </tr>
+            <tr>
+                <td>Pride of the Blue Dragon</td>
+                <td>Defense increases when in heat mode</td>
+                <td>400,000,000</td>
+            </tr>
+            <tr>
+                <td>Attack Power Up #4</td>
+                <td>Damage of regular attacks and heat actions for the brawler style increases</td>
+                <td>1,000,000,000</td>
+            </tr>
+            <tr>
+                <td>Fighting Knowledge (Competitive Spirit)</td>
+                <td>You cannot be defeated when you are in 3rd gear heat. But when you take damage
+                that would normally take you to zero health, you lose all your heat</td>
+                <td>1,000,000,000</td>
+            </tr>
+            <tr>
+                <td>Pride of the Yellow Dragon</td>
+                <td>When in 3rd gear. health restores when you perform a heat action</td>
+                <td>1,000,000,000</td>
+            </tr>
+            <tr>
+                <td>Secret of the Drunk King (Best Medicine)</td>
+                <td>Drinking alcohol restores a lot of health</td>
+                <td>1,000,000,000</td>
+            </tr>
+            <tr>
+                <td>secret of the Drunk King (Big Drunk Feeling)</td>
+                <td>When, the lower your health the more powerful your attacks</td>
+                <td>1,000,000,000</td>
+            </tr>
+            <tr>
+                <td>Secret of the Drunk King (Unconsciousness)</td>
+                <td>When intoxicated you cannot become dizzy or paralyzed</td>
+                <td>1,000,000,000</td>
+                
+            </tr>
+            <tr>
+                <td>Fighting Spirit (Runnning Kick)</td>
+                <td>Press Triangle/Y while running</td>
+                <td></td>
             </tr>
         </table>
         <p></p>
