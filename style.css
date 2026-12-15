@@ -7,13 +7,13 @@ body{
     background-color: #161725;
 }
 #logo {
-    background-color: black;
-    padding-right: 100%;
+    width: 250px;
+    height: 50%;
 }
 .navbutton {
     background-color:#7d0000;
     font-size: xx-large;
-    display: inline-block;
+    display: inline;
 }
 
 a:link {
@@ -27,33 +27,46 @@ a:visited {
 a:hover {
     color: blueviolet
 }
-h1 {
-    color: #dae1ad;
-    font-style: italic;
-    font-size: 20px;
-}
-.heading {
-    font-size: 65px;
-    margin-top: 75px;
-    margin-bottom: 20px;
-}
-
+/* index.html */
 .container1 {
     display: inline-block;
     max-width: 1000px;
-    padding: 20px;
-    background-color: #474853;
+    padding: 10px;
+    background-color: #3b3c47;
     margin: 10px;
+    outline: double;
+    outline-color: black;
+}
+#maintext{
     color:#dae1ad;
     font-size: 40px;
+    width: 50%;
+    max-width: 1000px;
 }
 #trailer{
     width: 1000px;
     height: 600px;
-    
+    margin-left: 150px;
 }
 #settingtext{
+    color:#dae1ad;
+    font-size: 40px;
     max-width: 750px;
+}
+#comment{
+    font-size: x-large;
+    background-color: #3b3c47;
+    padding: 5px;
+    margin-top: 50px;
+    outline: double;
+    outline-color: black;
+}
+/* characters.html */
+
+@media(max-width: 767px){
+    .navbutton{
+        display: block;
+    }
 }
 
 

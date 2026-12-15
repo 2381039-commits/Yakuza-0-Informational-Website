@@ -19,8 +19,6 @@
              id = "logo"
              width = 480
              height = 275>
-        <p></p>
-        
         <!-- navigation -->
         <nav>
         <!-- link to index.html -->
@@ -50,7 +48,7 @@
                 contains information for the game <u>Yakuza 0</u> such as characters, 
                 fighting styles and minigames.</strong></h1>
             <!-- bio text -->
-            <p class = "container1">Yakuza 0 is an action 
+            <p class = "container1" id = "maintext">Yakuza 0 is an action 
                 adventure prequel to Yakuza 1 released on March 12th 2015 in Japan and January 24th 2017 in North America 
                 and Europe By the game studio Ryu Ga Gotoku (Like a Dragon) where you play as Yakuza members Kazuma Kiryu and 
                 Goro Majima as they try and uncover a plot involving an empty lot. 
@@ -68,8 +66,11 @@
                     referrerpolicy = "strict-origin-when-cross-origin" 
                     allowfullscreen>
             </iframe>
-            <p class = container1 id = settingtext > The game takes place in 1988 in japan in the two locations: Kamurocho in Tokyo and Sotenbori in Osaka
+            <!-- setting text -->
+            <div class = "container1">
+            <p id = settingtext > The game takes place in 1988 in japan in the two locations: Kamurocho in Tokyo and Sotenbori in Osaka
             which are both fictional recreations of the real life locations: Kabukicho and Dotonbori</p>
+            </div>
             <!-- images -->
             <div class = "container1">
                 <img src = "images/yakuza0titlescreen.jpg"
@@ -90,10 +91,12 @@
              height = 275>
             </div>
             <!-- form -->
-            <form>
-                <label for = "comment">Enter your comment:</label>
-                <input type= "text" id= "comment">
-                <input type = "submit" value = "Submit">
+            <form id = "comment">
+                <label for = "comment">Username:</label>
+                <input type= "text">
+                <label for = "comment">What would you rate this website:</label>
+                <input type= "range">
+                <input type = "submit">
             </form>
         </main>
     </body>
