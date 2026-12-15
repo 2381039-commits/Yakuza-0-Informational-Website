@@ -19,6 +19,8 @@
              id = "logo"
              width = 480
              height = 275>
+        <p></p>
+        
         <!-- navigation -->
         <nav>
         <!-- link to index.html -->
@@ -67,10 +69,8 @@
                     allowfullscreen>
             </iframe>
             <!-- setting text -->
-            <div class = "container1">
-            <p id = settingtext > The game takes place in 1988 in japan in the two locations: Kamurocho in Tokyo and Sotenbori in Osaka
+            <p class = container1 id = settingtext > The game takes place in 1988 in japan in the two locations: Kamurocho in Tokyo and Sotenbori in Osaka
             which are both fictional recreations of the real life locations: Kabukicho and Dotonbori</p>
-            </div>
             <!-- images -->
             <div class = "container1">
                 <img src = "images/yakuza0titlescreen.jpg"
@@ -80,22 +80,22 @@
             </div>
             <div class = "container1">
                 <img src = "images/yakuza0majima.jpg"
-             alt = "Yakuza 0 title screen"
+             alt = "Yakuza 0 Goro Majima in Sotenbori"
              width = 480
              height = 275>
             </div>
             <div class = "container1">
                 <img src = "images/yakuza0kiryu.jpg"
-             alt = "Yakuza 0 title screen"
+             alt = "Yakuza 0 Kazuma Kiryu in Kamurocho"
              width = 480
              height = 275>
             </div>
             <!-- form -->
-            <form id = "comment">
-                <label for = "comment">Username:</label>
-                <input type= "text">
-                <label for = "comment">What would you rate this website:</label>
-                <input type= "range">
+            <form class = "comment">
+                <label for = "username">Username:</label>
+                <input type= "text" id = "username">
+                <label for = "rating">What would you rate this website:</label>
+                <input type= "range" id = "rating">
                 <input type = "submit">
             </form>
         </main>

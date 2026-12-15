@@ -5,27 +5,28 @@ body{
     font-size: large;
     font-weight: bold;
     background-color: #161725;
+    margin-left: 50px
 }
 #logo {
     width: 250px;
     height: 50%;
 }
 .navbutton {
-    background-color:#7d0000;
+    background-color:#3b3c47;
     font-size: xx-large;
     display: inline;
 }
 
 a:link {
-    color:#7cffd3;
+    color:#8888ff;
     text-decoration: none;
 }
 
 a:visited {
-    color:#7fff00;
+    color:#ffffff;
 }
 a:hover {
-    color: blueviolet
+    color: #9d0707
 }
 /* index.html */
 .container1 {
@@ -40,7 +41,6 @@ a:hover {
 #maintext{
     color:#dae1ad;
     font-size: 40px;
-    width: 50%;
     max-width: 1000px;
 }
 #trailer{
@@ -58,15 +58,48 @@ a:hover {
     background-color: #3b3c47;
     padding: 5px;
     margin-top: 50px;
-    outline: double;
-    outline-color: black;
+    border: double;
+    border-color: black;
 }
 /* characters.html */
-
+.container2{
+    display: flex;
+    flex-wrap: wrap;
+        
+}
+#kiryu{
+    color: #dae1ad;
+    margin-left: 50px;
+    margin-top: 10px;
+    font-size: 50px;
+    text-decoration: underline;
+}
+.kiryutext{
+    color: #dae1ad; 
+    margin-top: -50px;
+    margin-left: 50px;
+    font-size: 50px;
+    width: 2100px
+        
+}
+#kazumacharacter{
+    margin-left: 50px;
+    margin-top: 50px;
+}
 @media(max-width: 767px){
     .navbutton{
         display: block;
     }
+    
+    #trailer{
+        width: 500px;
+        height: 300px;
+        margin-left: 50px
+    }
+    .kiryutext{
+        width: 600px;
+    }
+    
 }
 
 
